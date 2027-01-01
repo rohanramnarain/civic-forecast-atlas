@@ -137,6 +137,7 @@ export function AuthorsAndSources() {
         <p className="mt-2">{historyCoverageNote} The dataset contains only part of the final day for both the historical bars and the backtest.</p>
         <div className="mt-3 flex flex-col items-start gap-2">
           <a href="/methodology/" className="text-primary underline">Prediction methodology and accuracy</a>
+          <a href="https://github.com/rohanramnarain/civic-forecast-atlas" className="text-primary underline">Source code on GitHub</a>
           <a href={evaluation.source} className="text-primary underline">Dataset and field definitions on NYC Open Data</a>
           <a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9/data_preview" className="text-primary underline">Browse the service request records</a>
         </div>
