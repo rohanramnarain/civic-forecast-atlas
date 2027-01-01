@@ -1,0 +1,12 @@
+{
+  "ensemble": {
+    "median_absolute_error": 4.813,
+    "within_five_pct": 50.7,
+    "p90_absolute_error": 75.061
+  },
+  "prior_year": {
+    "median_absolute_error": 5.0,
+    "within_five_pct": 51.1,
+    "p90_absolute_error": 78.0
+  }
+}

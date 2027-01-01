@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>CivicGrid NYC</title>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#233447"/><stop offset="1" stop-color="#10161d"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="url(#night)"/>
+  <path fill="#005e7d" d="M4 39h9v15H4z"/>
+  <path fill="#009d89" d="M15 28h9v26h-9z"/>
+  <path fill="#d6b529" d="M26 23h3v-7h2V6h2v10h2v7h3v31H26z"/>
+  <path fill="#fa8f19" d="M40 32h2v-6h5v6h2v22h-9z"/>
+  <path fill="#f44a37" d="M51 38l9-5v21h-9z"/>
+</svg>

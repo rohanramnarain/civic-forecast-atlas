@@ -1,0 +1,72 @@
+{
+  "release": "2027-v1",
+  "source": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "forecast_year": 2027,
+  "history_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "source_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "category_count": 186,
+  "forecastable_pairs": 26583,
+  "data_snapshot": {
+    "retrieved_at": "2027-01-01T19:03:35+00:00",
+    "latest_observation": "2026-12-31T02:40:52.000",
+    "source_end_exclusive": "2027-01-01",
+    "latest_day_requests": 639
+  },
+  "validation_year": 2026,
+  "validation_rows": 26161,
+  "validation_training_targets": [
+    2023,
+    2024,
+    2025
+  ],
+  "final_training_targets": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "validation_categories": 186,
+  "carry_forward_mae": 41.7747,
+  "ensemble_mae": 40.1552,
+  "models": {
+    "xgboost": {
+      "mae": 40.71,
+      "bytes": 66052,
+      "sha256": "0cb4ccff63087e1eb89ee38cb146aa193dfcc6bbbfa9958ba65f6d4b452d2dab"
+    },
+    "random_forest": {
+      "mae": 40.0165,
+      "bytes": 495039,
+      "sha256": "1b2acacd1f37e9327624db2c706b66710f0e42e348ada7659329b8b1f6673925"
+    },
+    "lightgbm": {
+      "mae": 40.1693,
+      "bytes": 140678,
+      "sha256": "7bd7a454835cc38c3f685df880b5157da937eb38dd2df32fb472904802d9c866"
+    }
+  },
+  "cohorts": {
+    "original": {
+      "rows": 3071,
+      "ensemble_mae": 183.26861817063784,
+      "carry_forward_mae": 190.62911103874958
+    },
+    "additional": {
+      "rows": 23090,
+      "ensemble_mae": 21.120967737601777,
+      "carry_forward_mae": 21.976916414032047
+    }
+  }
+}

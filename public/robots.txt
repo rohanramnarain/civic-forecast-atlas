@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://civicgrid-e8b69.web.app/sitemap.xml

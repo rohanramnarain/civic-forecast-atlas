@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How NYC 311 Complaint Predictions Work | CivicGrid NYC</title>
+  <meta name="description" content="Learn how CivicGrid uses NYC Open Data to predict 311 requests by ZIP code, how its three models performed in testing, and how to interpret an estimate.">
+  <link rel="canonical" href="https://civicgrid-e8b69.web.app/methodology/">
+  <link rel="icon" href="/civicgrid-skyline.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: dark; background: #10151b; color: #f4f1ec; font: 1rem/1.65 system-ui, sans-serif }
+    body { max-width: 42rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem }
+    h1, h2 { line-height: 1.15; font-family: Georgia, serif; font-weight: 500 }
+    h1 { font-size: clamp(2.4rem, 6vw, 3.6rem) } h2 { margin-top: 2rem }
+    a { color: #ffae59; text-underline-offset: .2em } a:focus-visible { outline: 2px solid; outline-offset: 3px }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main"><a href="/">CivicGrid NYC prediction map</a></nav>
+  <main>
+    <h1>How NYC 311 complaint predictions work</h1>
+    <p>CivicGrid estimates how many 311 requests New Yorkers will report in 2027 for a selected ZIP code and complaint type. The release covers 186 complaint types and 26,583 ZIP and complaint type combinations with recorded history.</p>
+    <h2>What do the map and bars measure?</h2>
+    <p>The historical bars show requests opened in 2024, 2025, and 2026, grouped by incident ZIP and complaint type. The January 1, 2027 snapshot includes records through 2:40 a.m. on December 31, 2026, New York time. Selecting a neighborhood helps you find a ZIP. The prediction covers the selected ZIP, including any other neighborhoods within it.</p>
+    <p>The counts describe reports made to 311. Several people can report the same problem, and some problems never get reported. A low count alone cannot establish how common a condition is. <a href="https://data.cityofnewyork.us/d/erm2-nwe9">Explore the original NYC Open Data service requests and field definitions</a>.</p>
+    <h2>Where does the 2027 estimate come from?</h2>
+    <p>XGBoost, LightGBM, and Random Forest run on your device. The models train on NYC Open Data from 2020 through 2026. Each uses the latest three annual counts, changes across years, and numerical representations of the ZIP and complaint type. The prediction bar shows the average of the three estimates. A value below one can appear when the models expect a complaint to be rare.</p>
+    <h2>How accurate were the predictions in testing?</h2>
+    <p>CivicGrid trained on earlier years and tested the models against the recorded 2026 counts for 26,161 ZIP and complaint type combinations across 186 categories. The three-model average missed by 40.16 requests on average. Repeating the 2025 count missed by 41.77 requests. Accuracy varies by ZIP and complaint type. <a href="/models/2027-v1/model-card.json">View the full 2027 release evaluation (JSON)</a>.</p>
+    <p>By Rohan Ramnarain, Marilyn Echeverria, and Matthew Bologna.</p>
+  </main>
+</body>
+</html>

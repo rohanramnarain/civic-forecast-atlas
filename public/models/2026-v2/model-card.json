@@ -1,0 +1,48 @@
+{
+  "release": "2026-v2",
+  "source": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "category_count": 186,
+  "validation_year": 2025,
+  "validation_rows": 25415,
+  "validation_training_targets": [
+    2023,
+    2024
+  ],
+  "final_training_targets": [
+    2023,
+    2024,
+    2025
+  ],
+  "validation_categories": 180,
+  "carry_forward_mae": 33.3789,
+  "ensemble_mae": 33.462,
+  "models": {
+    "xgboost": {
+      "mae": 33.2238,
+      "bytes": 73120,
+      "sha256": "d61ead7a27b5783b822334d3b8588f4fc594543eecfb9afa7089fb1fad9a63c8"
+    },
+    "random_forest": {
+      "mae": 33.9792,
+      "bytes": 759475,
+      "sha256": "a062466f42f626f8d00fb7d62131f2c76bfc145c036dfbc49881fe304a77f1e3"
+    },
+    "lightgbm": {
+      "mae": 33.639,
+      "bytes": 140678,
+      "sha256": "e196696eaae94b50219a4337b67df4050003742c4718e07989af17a97fd2c3dc"
+    }
+  },
+  "cohorts": {
+    "original": {
+      "rows": 3062,
+      "ensemble_mae": 147.10577816881047,
+      "carry_forward_mae": 153.17570215545396
+    },
+    "additional": {
+      "rows": 22353,
+      "ensemble_mae": 17.89461539205233,
+      "carry_forward_mae": 16.968639556211695
+    }
+  }
+}
